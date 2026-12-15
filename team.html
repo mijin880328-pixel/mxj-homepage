@@ -167,6 +167,7 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ga
 .chef.alt{background:var(--bg)}
 .chef.alt .chef-grid{grid-template-columns:minmax(0,6fr) minmax(0,6fr)}
 .chef.alt .chef-photo{order:2}
+.chef-grid.no-photo{grid-template-columns:1fr}.chef-grid.no-photo .chef-bio{max-width:720px}
 @media(max-width:860px){.chef.alt .chef-photo{order:0}.chef-photo.small{aspect-ratio:4/5;max-width:200px;justify-self:start}.chef-photo.small.wide{max-width:250px;aspect-ratio:700/793}}
 .chef-photo.food img{object-position:center}
 .chef-photo.small{width:100%;max-width:230px;aspect-ratio:4/5;justify-self:center}
@@ -318,10 +319,7 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ga
 <!-- 2. PARTNER CHEF · 송진우 -->
 <section class="chef alt" id="partner-chef">
   <div class="wrap">
-    <div class="chef-grid">
-      <figure class="chef-photo rv" aria-hidden="true">
-        <figcaption>Partner Chef · 송진우</figcaption>
-      </figure>
+    <div class="chef-grid no-photo">
       <div class="rv">
         <div class="eyebrow" style="display:flex">Partner Chef</div>
         <span class="role">파트너 셰프 · 양식</span>
