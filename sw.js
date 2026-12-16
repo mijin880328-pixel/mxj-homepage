@@ -1,5 +1,5 @@
 /* MXJ 앱용 서비스 워커: 항상 최신 내용을 먼저 받고, 인터넷이 끊겼을 때만 저장본을 보여 줍니다. */
-const CACHE = 'mxj-v1';
+const CACHE = 'mxj-v2';
 const CORE = ['./', './index.html', './about.html', './team.html', './partner-connect.html', './favicon.svg', './icons/icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
