@@ -520,6 +520,17 @@ nav.is-stuck {
 }
 .nav-links a:hover { color: var(--ink); }
 .nav-links a:hover::after { transform: scaleX(1); }
+.nav-app {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1.5px solid var(--accent); color: var(--accent); background: rgba(255,255,255,.7);
+  padding: 9.5px 16px; border-radius: 100px;
+  font-size: 13px; font-weight: 700; white-space: nowrap; flex: none;
+  transition: background .25s var(--ease), color .25s var(--ease);
+}
+.nav-app:hover { background: var(--accent); color: #fff; }
+.nav-app svg { width: 15px; height: 15px; flex: none; }
+@media (max-width: 560px) { .nav-app { padding: 8px 11px; font-size: 12px; gap: 4px; } .nav-app .nav-app-long { display: none; } }
+@media (display-mode: standalone) { .nav-app { display: none; } }
 .nav-cta {
   display: inline-flex; align-items: center; gap: 7px;
   background: var(--ink); color: #fff;
@@ -1189,6 +1200,7 @@ footer {
     <li><a href="partner-connect.html" data-en="Trusted Partners">안심 추천 파트너스</a></li>
   </ul>
   <button class="lang-toggle" id="langToggle" type="button" aria-label="Language"><span data-lang="ko">KO</span><span data-lang="en">EN</span></button>
+  <a class="nav-app" href="app.html" aria-label="MXJ 앱 설치 방법"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11l3 3 3-3M10 18h4"/></svg><span>앱<span class="nav-app-long"> 설치</span></span></a>
   <a class="nav-cta" href="https://pf.kakao.com/_bRxbxdX" target="_blank" rel="noopener">
     <span class="dot"></span>무료 상담
   </a>
