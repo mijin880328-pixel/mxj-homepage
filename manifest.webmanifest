@@ -1,0 +1,22 @@
+{
+  "name": "MXJ 엠엑스제이 · 원스톱 F&B 솔루션",
+  "short_name": "MXJ",
+  "description": "외식업 컨설팅(기술 전수창업) · 메뉴 개발(R&D) · 수퍼바이저 투입 · 외식업 소프트웨어 공급",
+  "lang": "ko",
+  "id": "/mxj-homepage/",
+  "start_url": "/mxj-homepage/?source=app",
+  "scope": "/mxj-homepage/",
+  "display": "standalone",
+  "background_color": "#15120E",
+  "theme_color": "#15120E",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "무료 상담 (카카오톡)", "short_name": "무료 상담", "url": "https://pf.kakao.com/_bRxbxdX" },
+    { "name": "대표 소개", "url": "/mxj-homepage/about.html" },
+    { "name": "구성원", "url": "/mxj-homepage/team.html" }
+  ]
+}
