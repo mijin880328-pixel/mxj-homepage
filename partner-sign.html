@@ -88,7 +88,7 @@ const fill=(t,s)=>esc(t).replace(/\n/g,'<br>').replace(/\{\{([^}]+)\}\}/g,(m,k)=
 function html(b,s){const k=b[0];if(k==='t'){const n=b[1][0].length,w=n===2?[30,70]:b[1][0][1]==='동의'?[70,15,15]:b[1][0][0]==='선택'?[14,40,46]:null;const hd=!['회사','사전 확인','수집 항목','매장명'].includes(b[1][0][0]);
   return`<table>${w?`<colgroup>${w.map(x=>`<col style="width:${x}%">`).join('')}</colgroup>`:''}${b[1].map((r,i)=>`<tr>${r.map(c=>i||!hd?`<td>${fill(c,s)}</td>`:`<th>${fill(c,s)}</th>`).join('')}</tr>`).join('')}</table>`}
  if(k==='i')return`<div class="it"><span>${esc(b[1])}</span><span>${fill(b[2],s)}</span></div>`;if(k==='pb')return'';return`<${k}>${fill(b[1],s)}</${k}>`}
-const fail=t=>{$('sub').textContent='문서를 열 수 없습니다.';$('lock').hidden=true;$('msg').hidden=false;$('msg').textContent=t};
+const fail=t=>{$('sub').textContent='문서를 열 수 없습니다.';$('msg').hidden=false;$('msg').textContent=t};
 let BODY='';
 async function open_(){const m=location.hash.match(/^#c=([\w-]+)\.([\w-]+)$/);
  if(!m)return fail('링크가 완전하지 않습니다. 받은 메시지의 링크를 다시 눌러 주세요. 계속 안 되면 엠엑스제이(010-3088-4306)로 연락해 주세요.');
